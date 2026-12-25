@@ -1,0 +1,1149 @@
+{
+  "last_episode_utc": "2026-12-25T01:25:27.779913+00:00",
+  "articles": {
+    "https://hackaday.com/2026/11/24/keeping-your-molten-salt-reactor-fuel-fresh-with-helium-bubbles/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/the-ladybird-browser-reaches-alpha/": "2026-11-25",
+    "https://www.scientificamerican.com/article/secrecy-surrounds-claims-of-russias-push-for-nukes-in-space/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/watch-this-virtual-mechanical-watch-do-its-thing/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/a-switchboard-operator-simulator-on-real-hardware/": "2026-11-25",
+    "https://www.scientificamerican.com/article/slime-molds-beat-mathematicians-at-complex-problems/": "2026-11-25",
+    "https://www.scientificamerican.com/article/read-the-age-of-alchemy-by-kit-chapman-with-scientific-american-in-december/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/ask-hackaday-putting-the-c-in-cpu/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/designing-a-passively-morphing-quadcopter-that-can-fly-through-gaps/": "2026-11-25",
+    "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": "2026-11-25",
+    "https://www.scientificamerican.com/article/lightning-strikes-could-more-than-double-by-2100-thanks-to-climate-change/": "2026-11-25",
+    "https://hackaday.com/2026/11/24/getting-started-with-hobbyist-level-3d-scanning-technologies/": "2026-11-25",
+    "https://www.scientificamerican.com/article/the-number-of-babies-getting-vaccinated-for-hepatitis-b-at-birth-is-dropping-precipitously/": "2026-11-25",
+    "https://www.scientificamerican.com/article/why-solving-the-riemann-hypothesis-wont-break-encryption/": "2026-11-25",
+    "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/": "2026-11-25",
+    "https://spectrum.ieee.org/nercs-data-center-power-rules": "2026-11-25",
+    "https://spectrum.ieee.org/swahili-speech-recognition": "2026-11-25",
+    "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/": "2026-11-25",
+    "https://www.scientificamerican.com/article/lagging-cdc-vaccination-data-could-hamstring-doctors-as-flu-season-hits/": "2026-11-25",
+    "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/": "2026-11-25",
+    "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/": "2026-11-25",
+    "https://semiengineering.com/ai-vs-high-level-synthesis/": "2026-11-25",
+    "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/": "2026-11-25",
+    "https://semiengineering.com/hope-is-not-a-strategy-what-first-silicon-success-really-takes/": "2026-11-25",
+    "https://semiengineering.com/why-photonic-design-is-becoming-a-system-level-challenge/": "2026-11-25",
+    "https://semiengineering.com/designing-a-microarchitecture-from-formal-proof-to-full-system/": "2026-11-25",
+    "https://semiengineering.com/how-can-ai-build-faster-and-better-silicon-for-physical-ai/": "2026-11-25",
+    "https://semiengineering.com/a-link-is-not-architecture-why-multi-die-systems-need-more-than-die-to-die-connectivity/": "2026-11-25",
+    "https://semiengineering.com/securing-the-chiplet-future-with-a-ucie-4-0-aware-verification-architecture/": "2026-11-25",
+    "https://semiengineering.com/verifying-ucie-mem-flexible-verification-for-compute-and-memory-chiplets/": "2026-11-25",
+    "https://www.photonics.com/Articles/Photonic-Chip-Sorts-Partially-Coherent-Light-into/p5/a72795": "2026-11-25",
+    "https://www.photonics.com/Articles/Industry-Collaboration-Pairs-Computational-Optics/p5/a72799": "2026-11-25",
+    "https://hackaday.com/2026/11/25/self-sensing-artificial-muscles-from-liquid-crystal-elastomer-with-graphene/": "2026-11-26",
+    "https://hackaday.com/2026/11/25/camera-upgrades-for-3d-printers/": "2026-11-26",
+    "https://hackaday.com/2026/11/25/daisy-chaining-stepper-motors/": "2026-11-26",
+    "https://hackaday.com/2026/11/25/the-curious-case-of-the-second-spacebar/": "2026-11-26",
+    "https://www.scientificamerican.com/article/in-2022-nasa-struck-an-asteroid-now-we-are-finally-seeing-the-massive-impact-up-close/": "2026-11-26",
+    "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/": "2026-11-26",
+    "https://hackaday.com/2026/11/25/voyager-1-stops-sending-data-reaches-one-light-day-from-earth/": "2026-11-26",
+    "https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/": "2026-11-26",
+    "https://hackaday.com/2026/11/25/first-smartphone-think-blue/": "2026-11-26",
+    "https://spectrum.ieee.org/darpa-triage-challenge-final-robots": "2026-11-26",
+    "https://www.scientificamerican.com/article/the-u-s-army-is-blowing-up-five-tons-of-toxic-lead-azide-in-iowa/": "2026-11-26",
+    "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography": "2026-11-26",
+    "https://www.scientificamerican.com/article/how-the-galileo-musicals-composer-sets-science-to-a-score-on-broadway/": "2026-11-26",
+    "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/": "2026-11-26",
+    "https://spectrum.ieee.org/europe-smart-glasses": "2026-11-26",
+    "https://hackaday.com/2026/11/25/game-boy-museum-on-a-cart-gives-the-gift-of-knowledge/": "2026-11-26",
+    "https://www.scientificamerican.com/podcast/episode/a-new-biography-reveals-the-private-life-of-stephen-hawking/": "2026-11-26",
+    "https://www.scientificamerican.com/article/this-is-the-best-time-to-eat-thanksgiving-dinner-for-your-health/": "2026-11-26",
+    "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/": "2026-11-26",
+    "https://semiengineering.com/blog-review-nov-25-3/": "2026-11-26",
+    "https://semiengineering.com/chip-industry-technical-paper-roundup-nov-25-2/": "2026-11-26",
+    "https://www.photonics.com/Articles/EUV-Tech-Appoints-Strategic-Technology-Fellow/p5/a72802": "2026-11-26",
+    "https://www.photonics.com/Articles/Micro-LED-Interconnect-Solutions-Developer/p5/a72801": "2026-11-26",
+    "https://www.scientificamerican.com/article/do-you-need-to-be-worried-about-flying-for-thanksgiving-this-year-we-asked-the-experts/": "2026-11-26",
+    "https://hackaday.com/2026/11/26/when-decoupling-capacitors-go-wrong/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/diagnosing-a-failed-lg-fridge-ice-maker/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/location-accurate-weather-for-your-gecko/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/scientific-analysis-of-nontraditional-garden-watering-method/": "2026-11-27",
+    "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/nasas-perseverance-and-odyssey-teams-investigate-technical-issues/": "2026-11-27",
+    "https://www.scientificamerican.com/article/the-hidden-math-behind-this-paradoxical-black-friday-sale-strategy/": "2026-11-27",
+    "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/": "2026-11-27",
+    "https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/": "2026-11-27",
+    "https://www.photonics.com/Articles/Mie-Void-Resonators-Extend-Wavefront-Shaping/p5/a72797": "2026-11-27",
+    "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/": "2026-11-30",
+    "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human/": "2026-11-30",
+    "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/": "2026-11-30",
+    "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/": "2026-11-30",
+    "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/": "2026-11-30",
+    "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/": "2026-11-30",
+    "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/": "2026-11-30",
+    "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/": "2026-11-30",
+    "https://www.scientificamerican.com/article/how-a-fungus-that-survived-chernobyl-could-help-trap-and-destroy-toxic-chemicals/": "2026-11-30",
+    "https://www.scientificamerican.com/article/what-would-happen-to-your-body-if-you-ate-only-pumpkin-pie-for-a-week/": "2026-11-30",
+    "https://www.photonics.com/Articles/Leonardo-DRS-Receives-Contract-to-Develop/p5/a72807": "2026-11-30",
+    "https://www.scientificamerican.com/article/the-scientific-quest-to-understand-alpha-gal-a-tick-borne-allergy-to-red-meat/": "2026-11-30",
+    "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/": "2026-11-30",
+    "https://www.scientificamerican.com/article/where-are-all-the-milky-ways-black-holes/": "2026-11-30",
+    "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/": "2026-11-30",
+    "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/": "2026-11-30",
+    "https://www.photonics.com/Articles/BluGlass-Enters-Surface-Emitting-Laser-Market/p5/a72806": "2026-11-30",
+    "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/": "2026-12-01",
+    "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/reading-jeep-ecus-with-ai-and-arduino/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/track-the-cargo-ships-riding-the-wind/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/3d-plotting-on-legacy-handhelds/": "2026-12-01",
+    "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/": "2026-12-01",
+    "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/": "2026-12-01",
+    "https://www.scientificamerican.com/article/expect-more-aftershocks-in-california-after-this-weekends-earthquake-experts-say/": "2026-12-01",
+    "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/prius-air-conditioner-compressor-drives-cable-winch/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/ship-tracking-on-the-commodore-128/": "2026-12-01",
+    "https://www.scientificamerican.com/article/earth-just-shattered-a-worrying-temperature-record-mere-days-after-setting-it/": "2026-12-01",
+    "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": "2026-12-01",
+    "https://semiengineering.com/tuning-opto-memristive-dynamics-for-reservoir-computing-through-wafer-scale-ws2-atomic-layer-control/": "2026-12-01",
+    "https://hackaday.com/2026/11/30/satellite-monitoring-for-bridge-maintenance/": "2026-12-01",
+    "https://www.scientificamerican.com/article/ancient-egyptians-used-this-curse-ritual-for-protection-for-hundreds-of-years/": "2026-12-01",
+    "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/": "2026-12-01",
+    "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/": "2026-12-01",
+    "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/": "2026-12-01",
+    "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/": "2026-12-01",
+    "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/": "2026-12-01",
+    "https://spectrum.ieee.org/smartwatch-touchpad-wearable-radar-array": "2026-12-01",
+    "https://www.scientificamerican.com/article/as-measles-surge-in-the-u-s-global-numbers-continue-to-drop/": "2026-12-01",
+    "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/": "2026-12-01",
+    "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/": "2026-12-01",
+    "https://www.scientificamerican.com/article/its-been-a-historically-quiet-atlantic-hurricane-season-what-gives/": "2026-12-01",
+    "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/": "2026-12-01",
+    "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/": "2026-12-01",
+    "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs/": "2026-12-01",
+    "https://www.photonics.com/Articles/Samsung-Display-Invests-in-ams-OSRAM-Becoming/p5/a72805": "2026-12-01",
+    "https://www.photonics.com/Articles/Imager-Mitigates-Potentially-Harmful-Effects-of/p5/a72796": "2026-12-01",
+    "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/": "2026-12-02",
+    "https://spectrum.ieee.org/riemann-ai-proof": "2026-12-02",
+    "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/": "2026-12-02",
+    "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/": "2026-12-02",
+    "https://spectrum.ieee.org/mercedes-self-driving": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/": "2026-12-02",
+    "https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/": "2026-12-02",
+    "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/": "2026-12-02",
+    "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/": "2026-12-02",
+    "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/": "2026-12-02",
+    "https://semiengineering.com/prepared-for-the-quantum-age/": "2026-12-02",
+    "https://semiengineering.com/confidence-aware-radar-vital-sign-monitoring-in-dynamic-scenarios/": "2026-12-02",
+    "https://semiengineering.com/blog-review-dec-2-3/": "2026-12-02",
+    "https://semiengineering.com/what-it-will-take-to-trust-ai-in-chip-design/": "2026-12-02",
+    "https://semiengineering.com/engineering-the-software-defined-vehicle-sdv-from-silicon-to-systems/": "2026-12-02",
+    "https://semiengineering.com/protecting-10base-t1s-ethernet-with-macsec/": "2026-12-02",
+    "https://www.photonics.com/Articles/Macnica-to-Acquire-iENSO/p5/a72811": "2026-12-02",
+    "https://www.photonics.com/Articles/Partners-Achieve-First-Light-at-New-Yorks-High/p5/a72810": "2026-12-02",
+    "https://www.photonics.com/Articles/Max-Planck-Institute-Names-Alexander-von-Humboldt/p5/a72812": "2026-12-02",
+    "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/": "2026-12-02",
+    "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/": "2026-12-02",
+    "https://hackaday.com/2026/12/01/retrotechtacular-the-dawn-of-the-jet-age/": "2026-12-02",
+    "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/": "2026-12-02",
+    "https://www.scientificamerican.com/article/the-mathematical-paradox-of-gabriels-horn-an-infinite-shape-with-finite-volume/": "2026-12-02",
+    "https://www.scientificamerican.com/article/rfk-jr-names-maha-mom-sara-brenner-to-lead-fda-on-interim-basis-once-again/": "2026-12-02",
+    "https://www.scientificamerican.com/article/first-of-its-kind-menstrual-migraine-drug-shows-promise-in-late-stage-clinical-trial/": "2026-12-02",
+    "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/": "2026-12-02",
+    "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/": "2026-12-02",
+    "https://www.scientificamerican.com/article/nasas-moon-rover-promise-marks-a-new-era-for-lunar-exploration/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/": "2026-12-02",
+    "https://www.scientificamerican.com/article/extraordinary-missions-in-science/": "2026-12-02",
+    "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/": "2026-12-02",
+    "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/": "2026-12-03",
+    "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/": "2026-12-03",
+    "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/": "2026-12-03",
+    "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/": "2026-12-03",
+    "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/": "2026-12-03",
+    "https://www.scientificamerican.com/article/a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space/": "2026-12-03",
+    "https://spectrum.ieee.org/ai-safety-aviation-lessons": "2026-12-03",
+    "https://hackaday.com/2026/12/03/some-renaissance-men-were-women/": "2026-12-03",
+    "https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding": "2026-12-03",
+    "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/": "2026-12-03",
+    "https://spectrum.ieee.org/chicago-metra-train-battery-electric": "2026-12-03",
+    "https://hackaday.com/2026/12/03/the-terminal-browser-you-always-wanted-but-for-the-wrong-reason/": "2026-12-03",
+    "https://www.scientificamerican.com/article/the-scientific-american-staffs-62-favorite-books-of-2026/": "2026-12-03",
+    "https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/": "2026-12-03",
+    "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/": "2026-12-03",
+    "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/": "2026-12-03",
+    "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/": "2026-12-03",
+    "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/": "2026-12-03",
+    "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/": "2026-12-03",
+    "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/": "2026-12-03",
+    "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/": "2026-12-03",
+    "https://semiengineering.com/are-automobiles-physical-ai/": "2026-12-03",
+    "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/": "2026-12-03",
+    "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/": "2026-12-03",
+    "https://www.photonics.com/Articles/Researchers-Add-Heater-to-Boost-Laser-Beam-Control/p5/a72817": "2026-12-03",
+    "https://www.photonics.com/Articles/Yole-Report-Tracks-the-Future-of-Silicon-Photonics/p5/a72816": "2026-12-03",
+    "https://hackaday.com/2026/12/02/broadening-the-spectrum-for-the-love-of-the-game/": "2026-12-03",
+    "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music/": "2026-12-03",
+    "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/": "2026-12-03",
+    "https://spectrum.ieee.org/huawei-trial-implications-for-6g": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/": "2026-12-03",
+    "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/": "2026-12-04",
+    "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/": "2026-12-04",
+    "https://hackaday.com/2026/12/04/magic-cards-head-to-the-bottom-of-the-ocean/": "2026-12-04",
+    "https://semiengineering.com/chip-industry-week-in-review-166/": "2026-12-04",
+    "https://hackaday.com/2026/12/03/a-rocket-boiler-with-an-extra-heat-exchanger/": "2026-12-04",
+    "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/": "2026-12-04",
+    "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/": "2026-12-04",
+    "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/": "2026-12-04",
+    "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/": "2026-12-04",
+    "https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/": "2026-12-07",
+    "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/": "2026-12-07",
+    "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/": "2026-12-07",
+    "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/": "2026-12-07",
+    "https://spectrum.ieee.org/moth-antenna-detector-drone": "2026-12-07",
+    "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/": "2026-12-07",
+    "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/": "2026-12-07",
+    "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/": "2026-12-07",
+    "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/": "2026-12-07",
+    "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/": "2026-12-07",
+    "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors": "2026-12-07",
+    "https://www.scientificamerican.com/article/trump-administration-cuts-to-key-nasa-center-eroded-space-science-technology-and-safety-new-report-says/": "2026-12-07",
+    "https://spectrum.ieee.org/video-friday-general-purpose-robot": "2026-12-07",
+    "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/": "2026-12-07",
+    "https://www.scientificamerican.com/article/astronomers-watch-as-exoworlds-collide/": "2026-12-07",
+    "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/": "2026-12-07",
+    "https://www.scientificamerican.com/podcast/episode/why-you-need-a-plan-for-your-digital-afterlife/": "2026-12-07",
+    "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/": "2026-12-08",
+    "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/": "2026-12-08",
+    "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/": "2026-12-08",
+    "https://www.scientificamerican.com/article/speculation-swirls-around-chinese-test-of-space-based-weapon-system/": "2026-12-08",
+    "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/": "2026-12-08",
+    "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/": "2026-12-08",
+    "https://spectrum.ieee.org/2026-ieee-genai-for-good": "2026-12-08",
+    "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": "2026-12-08",
+    "https://www.scientificamerican.com/article/kelving-waves-from-the-super-el-nino-are-about-to-push-californias-sea-levels-even-higher/": "2026-12-08",
+    "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/": "2026-12-08",
+    "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/": "2026-12-08",
+    "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/": "2026-12-08",
+    "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro/": "2026-12-08",
+    "https://spectrum.ieee.org/brazil-ai-supercomputers-llms": "2026-12-08",
+    "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/": "2026-12-08",
+    "https://spectrum.ieee.org/iodine-hall-effect-thruster": "2026-12-08",
+    "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/": "2026-12-08",
+    "https://spectrum.ieee.org/malaysia-chips-data-centers": "2026-12-08",
+    "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/": "2026-12-08",
+    "https://www.scientificamerican.com/podcast/episode/el-nino-fuels-california-flooding-as-global-temperatures-hit-record-highs/": "2026-12-08",
+    "https://www.scientificamerican.com/article/what-counts-as-alive-these-million-year-old-microbes-test-the-limit/": "2026-12-08",
+    "https://semiengineering.com/speculative-decoding-in-ai-chips/": "2026-12-08",
+    "https://semiengineering.com/what-happened-to-high-level-synthesis/": "2026-12-08",
+    "https://www.photonics.com/Articles/Rewritable-Displays-Maintain-Images-for-Months/p5/a72825": "2026-12-08",
+    "https://www.photonics.com/Articles/Safran-to-Acquire-70-of-Night-Vision-Systems/p5/a72824": "2026-12-08",
+    "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/": "2026-12-09",
+    "https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/": "2026-12-09",
+    "https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/": "2026-12-09",
+    "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/": "2026-12-09",
+    "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/": "2026-12-09",
+    "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/": "2026-12-09",
+    "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/": "2026-12-09",
+    "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/": "2026-12-09",
+    "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/": "2026-12-09",
+    "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "2026-12-09",
+    "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/": "2026-12-09",
+    "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/": "2026-12-09",
+    "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/": "2026-12-09",
+    "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors": "2026-12-09",
+    "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/": "2026-12-09",
+    "https://spectrum.ieee.org/russian-data-centers-drone-attacks": "2026-12-09",
+    "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/": "2026-12-09",
+    "https://www.photonics.com/Articles/SPIE-Announces-2027-Startup-Challenge-Finalists/p5/a72828": "2026-12-09",
+    "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/": "2026-12-09",
+    "https://spectrum.ieee.org/rsa-cryptography-ai-nsa": "2026-12-09",
+    "https://www.scientificamerican.com/article/why-ovaries-could-be-the-key-to-longevity/": "2026-12-09",
+    "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/": "2026-12-09",
+    "https://www.scientificamerican.com/article/what-my-brca2-result-reveals-about-the-limits-of-cancer-genetic-tests/": "2026-12-09",
+    "https://www.scientificamerican.com/article/gravity-could-push-instead-of-pull-if-its-quantum/": "2026-12-09",
+    "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/": "2026-12-09",
+    "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/": "2026-12-09",
+    "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/": "2026-12-09",
+    "https://semiengineering.com/photonics-qualification-faces-high-volume-test/": "2026-12-09",
+    "https://semiengineering.com/new-frontiers-in-multimodal-analytics/": "2026-12-09",
+    "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/": "2026-12-09",
+    "https://semiengineering.com/beyond-the-silicon-age-part-1/": "2026-12-09",
+    "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/": "2026-12-09",
+    "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/": "2026-12-10",
+    "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/": "2026-12-10",
+    "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/": "2026-12-10",
+    "https://semiengineering.com/a-little-ai-goes-a-long-way/": "2026-12-10",
+    "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/": "2026-12-10",
+    "https://semiengineering.com/introduction-to-fp8-formats-part-2/": "2026-12-10",
+    "https://semiengineering.com/moving-compute-to-the-data/": "2026-12-10",
+    "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/": "2026-12-10",
+    "https://semiengineering.com/designing-for-less-memory/": "2026-12-10",
+    "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/": "2026-12-10",
+    "https://www.photonics.com/Articles/Atom-Computing-Adds-355-Million-in-Financing/p5/a72833": "2026-12-10",
+    "https://www.photonics.com/Articles/GlobalFoundries-Finalizes-300M-CHIPS-Act-Award/p5/a72832": "2026-12-10",
+    "https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/": "2026-12-10",
+    "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/": "2026-12-10",
+    "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/": "2026-12-10",
+    "https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/": "2026-12-10",
+    "https://hackaday.com/2026/12/09/floss-weekly-episode-884-on-the-shoulders-of-giants/": "2026-12-10",
+    "https://spectrum.ieee.org/ai-movie-seedance-sora-films": "2026-12-10",
+    "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/": "2026-12-10",
+    "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/": "2026-12-10",
+    "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/": "2026-12-10",
+    "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/": "2026-12-10",
+    "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/": "2026-12-10",
+    "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/": "2026-12-10",
+    "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/": "2026-12-10",
+    "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/": "2026-12-10",
+    "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/": "2026-12-10",
+    "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/": "2026-12-10",
+    "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/": "2026-12-10",
+    "https://semiengineering.com/rethinking-humanoid-control/": "2026-12-10",
+    "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/": "2026-12-11",
+    "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/": "2026-12-11",
+    "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/": "2026-12-11",
+    "https://semiengineering.com/chip-industry-week-in-review-167/": "2026-12-11",
+    "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/": "2026-12-11",
+    "https://www.scientificamerican.com/article/unusual-twin-cyclones-spin-on-opposite-sides-of-the-equator/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/": "2026-12-11",
+    "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/": "2026-12-11",
+    "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/": "2026-12-11",
+    "https://spectrum.ieee.org/direct-to-device-satellite-airship": "2026-12-11",
+    "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/": "2026-12-11",
+    "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/": "2026-12-11",
+    "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/": "2026-12-11",
+    "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/": "2026-12-11",
+    "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/": "2026-12-11",
+    "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/": "2026-12-11",
+    "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/": "2026-12-14",
+    "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/": "2026-12-14",
+    "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/": "2026-12-14",
+    "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/": "2026-12-14",
+    "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/": "2026-12-14",
+    "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/": "2026-12-14",
+    "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/": "2026-12-14",
+    "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/": "2026-12-14",
+    "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/": "2026-12-14",
+    "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/": "2026-12-14",
+    "https://spectrum.ieee.org/ai-model-forensics-chip-origins": "2026-12-14",
+    "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/": "2026-12-14",
+    "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/": "2026-12-14",
+    "https://www.scientificamerican.com/article/math-puzzle-cut-snowflakes/": "2026-12-14",
+    "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/": "2026-12-14",
+    "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria": "2026-12-14",
+    "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": "2026-12-14",
+    "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo": "2026-12-14",
+    "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/": "2026-12-14",
+    "https://www.scientificamerican.com/article/the-race-to-talk-to-animals-now-has-a-10-million-xprize/": "2026-12-14",
+    "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/": "2026-12-14",
+    "https://www.scientificamerican.com/article/what-sound-does-a-meteor-make/": "2026-12-14",
+    "https://www.scientificamerican.com/podcast/episode/zachary-masons-fabrications-uses-short-stories-to-explore-the-inner-lives-of-advanced-artificial-intelligence/": "2026-12-14",
+    "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/": "2026-12-15",
+    "https://spectrum.ieee.org/wildfire-sensor-xprize-finalist": "2026-12-15",
+    "https://spectrum.ieee.org/bot-detection-social-media": "2026-12-15",
+    "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/": "2026-12-15",
+    "https://spectrum.ieee.org/tiny-ai-models-china-startup": "2026-12-15",
+    "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/": "2026-12-15",
+    "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/": "2026-12-15",
+    "https://semiengineering.com/what-comes-after-axi-bridges/": "2026-12-15",
+    "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/": "2026-12-15",
+    "https://www.photonics.com/Articles/LaserNetUS-Consortium-Expands-Capabilities-for/p5/a72844": "2026-12-15",
+    "https://www.photonics.com/Articles/SPARQ-Project-Pursues-Ultimate-Photon-Detector/p5/a72841": "2026-12-15",
+    "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/": "2026-12-15",
+    "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/": "2026-12-15",
+    "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/": "2026-12-15",
+    "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/": "2026-12-15",
+    "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/": "2026-12-15",
+    "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/": "2026-12-15",
+    "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/": "2026-12-15",
+    "https://www.scientificamerican.com/article/can-we-slow-down-womens-biological-clock/": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/": "2026-12-15",
+    "https://www.scientificamerican.com/article/feeling-sad-how-to-treat-seasonal-affective-disorder/": "2026-12-15",
+    "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke": "2026-12-15",
+    "https://spectrum.ieee.org/voyager": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/": "2026-12-15",
+    "https://spectrum.ieee.org/agentic-ai-in-banking-finance": "2026-12-15",
+    "https://www.scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll/": "2026-12-15",
+    "https://www.scientificamerican.com/article/people-are-injecting-cadaver-fat-instead-of-filler-is-it-safe/": "2026-12-15",
+    "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/": "2026-12-15",
+    "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/": "2026-12-16",
+    "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/": "2026-12-16",
+    "https://semiengineering.com/blog-review-dec-16-3/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/": "2026-12-16",
+    "https://www.scientificamerican.com/article/the-correct-way-to-add-fractions-incorrectly-according-to-math/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/": "2026-12-16",
+    "https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/": "2026-12-16",
+    "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/": "2026-12-16",
+    "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/": "2026-12-17",
+    "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/": "2026-12-17",
+    "https://spectrum.ieee.org/2026-ieee-future-tech-explorers": "2026-12-17",
+    "https://www.scientificamerican.com/article/the-theory-that-neanderthals-were-cannibals-may-be-all-wrong/": "2026-12-17",
+    "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/": "2026-12-17",
+    "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/": "2026-12-17",
+    "https://www.scientificamerican.com/article/scientists-just-set-a-new-superconductivity-record/": "2026-12-17",
+    "https://spectrum.ieee.org/formal-verification-code": "2026-12-17",
+    "https://www.scientificamerican.com/article/astronomers-find-a-ghostly-galaxy-filled-with-giant-stars/": "2026-12-17",
+    "https://hackaday.com/2026/12/16/usb-c-joins-the-military/": "2026-12-17",
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "2026-12-17",
+    "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "2026-12-17",
+    "https://www.scientificamerican.com/article/heres-how-to-read-the-greatest-map-of-our-galaxy-ever-made/": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/": "2026-12-17",
+    "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/": "2026-12-17",
+    "https://www.photonics.com/Articles/Edmund-Optics-Acquires-Rochester-Precision-Optics/p5/a72858": "2026-12-17",
+    "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/": "2026-12-17",
+    "https://www.scientificamerican.com/podcast/episode/the-weird-and-wild-history-of-chemistry/": "2026-12-17",
+    "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/": "2026-12-17",
+    "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/": "2026-12-18",
+    "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/": "2026-12-18",
+    "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/": "2026-12-18",
+    "https://spectrum.ieee.org/backside-power-delivery-2678700890": "2026-12-18",
+    "https://www.scientificamerican.com/article/how-christmas-church-bells-ring-in-hidden-mathematical-patterns/": "2026-12-18",
+    "https://www.scientificamerican.com/article/coal-mining-is-sinking-the-great-wall-of-china/": "2026-12-18",
+    "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/": "2026-12-18",
+    "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/": "2026-12-18",
+    "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/": "2026-12-18",
+    "https://www.scientificamerican.com/article/was-the-star-of-bethlehem-real-a-physicist-rules-out-popular-astronomical-explanations/": "2026-12-18",
+    "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models": "2026-12-18",
+    "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/": "2026-12-18",
+    "https://spectrum.ieee.org/zoe-lofgren-science-policy": "2026-12-18",
+    "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/": "2026-12-18",
+    "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/": "2026-12-18",
+    "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "2026-12-18",
+    "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/": "2026-12-18",
+    "https://semiengineering.com/high-na-euv-up-in-stitches/": "2026-12-18",
+    "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/": "2026-12-18",
+    "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/": "2026-12-18",
+    "https://semiengineering.com/does-photonics-have-a-moores-law/": "2026-12-18",
+    "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/": "2026-12-18",
+    "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/": "2026-12-18",
+    "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/": "2026-12-18",
+    "https://semiengineering.com/leading-edge-processes-for-the-ai-era/": "2026-12-18",
+    "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling/": "2026-12-18",
+    "https://www.photonics.com/Articles/SamanTree-Raises-43M-to-Accelerate-Expansion/p5/a72860": "2026-12-18",
+    "https://www.photonics.com/Articles/STMicroelectronics-Acquires-InP-Capabilities-from/p5/a72859": "2026-12-18",
+    "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/": "2026-12-18",
+    "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/": "2026-12-21",
+    "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/": "2026-12-21",
+    "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/": "2026-12-21",
+    "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/": "2026-12-21",
+    "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/": "2026-12-21",
+    "https://spectrum.ieee.org/top-computing-news-stories-2026": "2026-12-21",
+    "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/": "2026-12-21",
+    "https://www.scientificamerican.com/article/why-endometriosis-extends-beyond-the-reproductive-system/": "2026-12-21",
+    "https://www.scientificamerican.com/article/rudolph-isnt-the-only-deer-that-glows/": "2026-12-21",
+    "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/": "2026-12-21",
+    "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/": "2026-12-21",
+    "https://spectrum.ieee.org/top-transportation-news-2026": "2026-12-21",
+    "https://www.scientificamerican.com/article/a-common-reaction-may-be-damaging-sperm-in-ways-fertility-tests-may-miss/": "2026-12-21",
+    "https://www.scientificamerican.com/article/why-shrinking-like-ant-man-would-not-be-nearly-as-fun-as-it-looks/": "2026-12-21",
+    "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/": "2026-12-21",
+    "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/": "2026-12-21",
+    "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/": "2026-12-21",
+    "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/": "2026-12-21",
+    "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/": "2026-12-21",
+    "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/": "2026-12-21",
+    "https://spectrum.ieee.org/video-friday-quadruped-robot-arms": "2026-12-21",
+    "https://www.scientificamerican.com/article/desert-exoplanets-like-arrakis-in-dune-are-more-common-than-you-might-think/": "2026-12-21",
+    "https://spectrum.ieee.org/top-military-tech-news-2026": "2026-12-21",
+    "https://www.scientificamerican.com/article/january-2027-science-history-from-50-100-and-150-years-ago/": "2026-12-21",
+    "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/": "2026-12-21",
+    "https://www.scientificamerican.com/article/the-best-quotes-scientific-american-heard-all-year-in-2026/": "2026-12-21",
+    "https://www.scientificamerican.com/article/is-the-milky-way-andromeda-collision-canceled-not-so-fast/": "2026-12-21",
+    "https://www.scientificamerican.com/article/the-11-most-incredible-nature-images-of-2026-according-to-scientific-american/": "2026-12-21",
+    "https://www.scientificamerican.com/podcast/episode/elf-on-the-shelf-and-the-new-normal-of-childhood-under-surveillance/": "2026-12-21",
+    "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/": "2026-12-21",
+    "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/": "2026-12-21",
+    "https://semiengineering.com/chip-industry-week-in-review-168/": "2026-12-21",
+    "https://www.photonics.com/Articles/Australian-University-Opens-Advanced-Laser/p5/a72863": "2026-12-21",
+    "https://www.photonics.com/Articles/Leonardo-DRS-Restructures-to-Accelerate-Strategic/p5/a72862": "2026-12-21",
+    "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/": "2026-12-22",
+    "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/": "2026-12-22",
+    "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/": "2026-12-22",
+    "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/": "2026-12-22",
+    "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/": "2026-12-22",
+    "https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/": "2026-12-22",
+    "https://www.scientificamerican.com/article/the-ursid-meteor-shower-peaks-and-a-christmas-supermoon-dont-miss-the-last-celestial-shows-of-the-year/": "2026-12-22",
+    "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/": "2026-12-22",
+    "https://spectrum.ieee.org/top-tech-policy-news-2026": "2026-12-22",
+    "https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/": "2026-12-22",
+    "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/": "2026-12-22",
+    "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/": "2026-12-22",
+    "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/": "2026-12-22",
+    "https://www.scientificamerican.com/article/what-are-the-odds-of-a-white-christmas/": "2026-12-22",
+    "https://www.scientificamerican.com/article/the-worlds-first-nuclear-clock-is-ticking/": "2026-12-22",
+    "https://www.scientificamerican.com/podcast/episode/new-covid-variant-home-alone-concussions-and-fun-science-history/": "2026-12-22",
+    "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/": "2026-12-22",
+    "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/": "2026-12-22",
+    "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/": "2026-12-22",
+    "https://semiengineering.com/agentic-coverage-closure/": "2026-12-22",
+    "https://semiengineering.com/limiters-to-an-ai-flow/": "2026-12-22",
+    "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/": "2026-12-22",
+    "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/": "2026-12-22",
+    "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/": "2026-12-22",
+    "https://www.photonics.com/Articles/DARPA-Program-Aims-to-Improve-Chip-Scale-Lasers/p5/a72866": "2026-12-22",
+    "https://www.photonics.com/Articles/Allient-to-Acquire-MICRONIX-USA/p5/a72865": "2026-12-22",
+    "https://hackaday.com/2026/12/22/a-singing-fruit-fly/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/": "2026-12-23",
+    "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/": "2026-12-23",
+    "https://www.scientificamerican.com/article/the-king-tides-are-back-that-means-christmas-flooding-for-california/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/": "2026-12-23",
+    "https://www.scientificamerican.com/article/farey-fractions-create-beautiful-fractal-images/": "2026-12-23",
+    "https://www.scientificamerican.com/article/a-potent-christmas-storm-is-coming-for-the-northeast-and-nyc/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/": "2026-12-23",
+    "https://www.scientificamerican.com/article/how-ai-hacked-the-internet-in-2026/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/3d-printing-a-proper-train/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/": "2026-12-23",
+    "https://spectrum.ieee.org/top-biomedical-news-2026": "2026-12-23",
+    "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component/": "2026-12-23",
+    "https://www.scientificamerican.com/article/newly-discovered-burial-shaft-in-egypt-may-hold-worlds-first-egyptologist/": "2026-12-23",
+    "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/": "2026-12-23",
+    "https://spectrum.ieee.org/india-sir-voter-rolls-algorithms": "2026-12-23",
+    "https://www.scientificamerican.com/article/nasa-faces-a-nuclear-power-crunch-in-2028/": "2026-12-23",
+    "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/": "2026-12-23",
+    "https://www.scientificamerican.com/article/a-pancreatic-cancer-drug-is-one-of-the-biggest-breakthroughs-of-2026/": "2026-12-23",
+    "https://www.photonics.com/Articles/QED-Technologies-Acquires-Arizona-Optical/p5/a72869": "2026-12-23",
+    "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/": "2026-12-23",
+    "https://www.scientificamerican.com/article/how-2026-changed-math-forever/": "2026-12-23",
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/": "2026-12-23",
+    "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/": "2026-12-23",
+    "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/": "2026-12-23",
+    "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/": "2026-12-23",
+    "https://semiengineering.com/a-link-is-not-architecture/": "2026-12-23",
+    "https://semiengineering.com/can-ai-capture-chip-design-expertise/": "2026-12-23",
+    "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/": "2026-12-23",
+    "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/": "2026-12-23",
+    "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/": "2026-12-23",
+    "https://www.photonics.com/Articles/Simulation-Study-Determines-Optimal-Placement/p5/a72868": "2026-12-23",
+    "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/": "2026-12-24",
+    "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/": "2026-12-24",
+    "https://www.scientificamerican.com/article/ai-comes-for-math/": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/": "2026-12-24",
+    "https://www.scientificamerican.com/article/why-scientists-are-pushing-back-against-anthropics-claude-ai-restrictions/": "2026-12-24",
+    "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/": "2026-12-24",
+    "https://www.scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/": "2026-12-24",
+    "https://spectrum.ieee.org/top-robots-stories-2026": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/": "2026-12-24",
+    "https://www.scientificamerican.com/article/grace-meng-explains-how-a-democratic-congress-plans-to-renew-faith-in-american-science/": "2026-12-24",
+    "https://www.scientificamerican.com/article/europe-seeks-its-own-human-spaceflight-program-by-2036/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/": "2026-12-24",
+    "https://www.scientificamerican.com/article/scientists-have-chased-a-better-tuberculosis-vaccine-for-decades-two-new-shots-offer-promise/": "2026-12-24",
+    "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026/": "2026-12-24",
+    "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/": "2026-12-24",
+    "https://www.scientificamerican.com/article/asml-400-million-machine-prints-the-worlds-smallest-circuits/": "2026-12-24",
+    "https://www.scientificamerican.com/podcast/episode/why-holiday-traditions-make-us-happier-and-help-reduce-stress/": "2026-12-24",
+    "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/": "2026-12-24",
+    "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/": "2026-12-24",
+    "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/": "2026-12-24",
+    "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/": "2026-12-24",
+    "https://semiengineering.com/blog-review-dec-23-2/": "2026-12-24",
+    "https://www.photonics.com/Articles/EPIC-Appoints-European-Partnership-Operations/p5/a72870": "2026-12-24",
+    "https://www.photonics.com/Articles/Infleqtion-Acquires-RF-Sensing-Pioneer-Rydberg/p5/a72872": "2026-12-24",
+    "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/": "2026-12-25",
+    "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/": "2026-12-25",
+    "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/": "2026-12-25",
+    "https://www.photonics.com/Articles/Bond-Optics-Receives-10M-Investment-Week-in/p5/a72874": "2026-12-25",
+    "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/": "2026-12-25",
+    "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/": "2026-12-25",
+    "https://spectrum.ieee.org/top-telecom-stories-2026": "2026-12-25",
+    "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/": "2026-12-25",
+    "https://www.scientificamerican.com/article/chimps-give-their-friends-special-treatment/": "2026-12-25",
+    "https://www.scientificamerican.com/article/the-9-wildest-animal-discoveries-of-2026/": "2026-12-25",
+    "https://www.scientificamerican.com/article/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life/": "2026-12-25",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "2026-12-25",
+    "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/": "2026-12-25",
+    "https://www.photonics.com/Articles/Novanta-Names-President-for-Robotics-Business/p5/a72873": "2026-12-25"
+  },
+  "stories": [
+    {
+      "date": "2026-12-11",
+      "summary": "OpenAI and Anthropic find exotic four-dimensional spheres, Poincaré conjecture fails in smooth form"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Twin cyclones Kaani and Bertrand on both sides of the equator"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "THC drink ban due December 11"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Airships versus satellites for direct-to-device phone service"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "AI in IVF and unproven benefits"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Update: Nvidia classified hearing, 10-Q filing, Huang pay cut, smuggling indictment"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Chip industry week: equipment forecasts, Intel 14A, niobium phosphide, deals"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Gas stations in an EV future, Alberta study"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Southern California steelhead and Endangered Species Act changes"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Four not-quite-breakthroughs for 2027"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "When the Nobel Prize flops"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Short news from The Download: unemployment portal attacks, Chinese car ban, lunar home, Warren on AI, Starlink in South Africa, measles shot, climate health, spaceplane, superbubbles"
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Maker corner: DOSBox on Raspberry Pi, Carton Clock, CYD frequency generator, kids' NFC console, Chinese military computer, artificial post-synapse"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "OpenAI posts proofs overlapping Anthropic's math claims, and mathematicians react"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Experts' letter against AI limits on cryptography research, and how encryption works"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Forensic analysis traces Chinese open-weight models to Nvidia chips"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "IMAP's first results on the heliosphere"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "$10 million XPRIZE for animal communication"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Chiplets move toward mass market"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news from The Download: Nvidia anti-smuggling plan, Cyber Command breach, Air Force code, China space weapons, Arctic data centers, ozone hole, Amodei, Andromeda, 2027 heat"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news, chip research: microLED self-assembly, AI side channels, HBF for MoE inference, PolyPUM, WaferSim"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news: Nigeria's minigrid startups"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news: sponsored piece on dim software factories"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news: sea ice life, shower epiphanies, meteor sounds, snowflake puzzle"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Short news: Video Friday and Zachary Mason's Fabrications"
+    },
+    {
+      "date": "2026-12-14",
+      "summary": "Maker corner: JellyCam, IKEA ALPSTUGA, A Close Approach, Philips PM 4422, OpenSCAD cat cottage, RTL-SDR direction finding, Hackaday Links"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Update: Anthropic's forty-one proofs verified by Sutherland; OpenAI's Catalan's constant claim and mathematicians' reactions"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Voyager 1 resumes transmitting, and what comes next with New Horizons and IMAP"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Doctors paid to train AI clones for pharma market research"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Why robots need reinforcement learning in simulation, not just imitation"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "XPrize Wildfire and Dryad's smoke-sniffing sensors"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Why platforms struggle to separate bots from humans, Brazil's Lula's Army case"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "AI agents handling bank accounts and authentication efforts"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "PMAOS micro-models for 2G phones and small robots"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Cohesin loss and the biological clock"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Treating seasonal affective disorder"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Measles in the US, MMR split, climate-health evidence, sea bream study"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Short news from The Download: Nvidia China shipments, UK energy hack, health insurance cyberattack, Anthropic monopoly fears, OpenAI Astra, supersonic flight vote, EPA records, Apple Watch AI, agent praise"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Short news, chips: gain-cell memory, boron nitride dielectrics, networks on chip"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Short news, Photonics Spectra: LaserNetUS, SPARQ detector"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Short news: cadaver fat injections"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Short news: AI robot painting"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Remembering Acorn cofounder Christopher Curry"
+    },
+    {
+      "date": "2026-12-15",
+      "summary": "Maker corner: 12 kW toaster, 16x2 LCD graphics, Telly Boy, Atari ST MeshCore, gigapixel die microscope"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "FDA approves Galleri multi-cancer blood test"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Random number generator fingerprints in Nature and Nature Communications papers"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "TV manufacturers detecting RTINGS tests"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Farey sums and adding fractions incorrectly"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "imec z-pitch scaling for 3D NAND"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Short news: Semiconductor Engineering blog review"
+    },
+    {
+      "date": "2026-12-16",
+      "summary": "Short news: Game Boy engine dashboard, Tiny BASIC, OpenOSC, hydration coaster, train emergency chain"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Superconductivity record near minus three degrees Celsius, three teams"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Cloudflare review: bots outnumber humans"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Gaia Data Release 4, the biggest map of the galaxy"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Formal verification for AI-written code"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "SMASH, the camera-only table tennis humanoid"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "UMP-DLA-1, a pristine galaxy of giant stars"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Neanderthal defleshing and the cannibalism question"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Update: California's warm ocean, kelp and sea lions"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "New Colorado shrew species"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Maker corner: ultrasound heart rate, military USB-C, SDR32, plastic rocket engine, Polly Pocket cyberdeck"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Short news: G20 AI clash, SKALA scam, Huang testimony, Woolworths hack, European astronauts, Tesla EU, Colossal moa"
+    },
+    {
+      "date": "2026-12-17",
+      "summary": "Short news: AI @ Work, IEEE challenge, Edmund Optics, Age of Alchemy book club, FLOSS Weekly"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Anthropic and Claude's genetic conjectures, $100 million funding"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Hardwired pause: controlling AI training chips"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "AI's year in ten charts, plus four states suing AI firms"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Zoe Lofgren and Congress's science and tech agenda"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "China's control of rare earths"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Backside chips at IEDM"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "High-NA EUV and stitching"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Packaging conference and photonics scaling"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Coal mining sinking the Great Wall"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Star of Bethlehem simulations"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Change ringing and church bell math"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Hollywood and longevity science"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Short news: Google settlement, Justice Department hack, China chips, stolen Nvidia chips, grid and data centers, Nature retraction, Meta teen limits, China space surveillance, alien's-eye view, SamanTree, STMicroelectronics"
+    },
+    {
+      "date": "2026-12-18",
+      "summary": "Maker corner: RMK, ESP32 LTE, USB knob, Heroes II on ZX Evolution, nuclear decay randomness, Stadia bridge, WiFi detector"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Update: OpenAI claims the Birch and Swinnerton-Dyer conjecture, verified in Lean by Sutherland"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Methane slip from data center gas engines"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Chip industry week: Samsung, Micron, TSMC investments, Micron earnings, export and visa rules"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Milky Way and Andromeda collision flip-flop, Gaia black holes, co-orbital planet candidates"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Desert exoplanets like Arrakis"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Endometriosis as a whole-body disease"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Glycation and sperm DNA damage"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Glowing white-tailed deer"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "IEEE Spectrum year-end roundups: computing, transportation, military tech"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Short news, Hackaday Links: saw blade recall, SkyFall rotor tests, supermoon, Google search limits"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Short news from The Download: TikTok fine, House Democrats' AI plan, State Department hack, NYC Amazon rules, Grok lawsuit, CD sales"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Short news, Photonics Spectra: OPTIC Copenhagen, TRUMPF office, Leonardo DRS restructuring"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Short news, chip research papers"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Maker corner: shape-changing lens, Santra browser, e-ink Pokémon card, Genesis DVD player, N-Gage PhantomLink, Video Friday"
+    },
+    {
+      "date": "2026-12-21",
+      "summary": "Short news: Ant-Man shrinking, Elf on the Shelf and child data privacy"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Update: biologists react to Anthropic's 250 conjectures and grant deal"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "MIT Technology Review's six worst technologies of 2026"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "IEA report: oil demand stays down in 2027, emissions unclear"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "The first self-contained nuclear clock"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Sony camera's C2PA signing key can be extracted"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "COVID variant Perijove, and Home Alone concussions"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "White Christmas odds, El Niño, Ursids and Christmas supermoon"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "MIT paper on ultra-low-voltage chips for AI inference"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Semiconductor Engineering: AI and junior engineers panel, 45-year farewell column"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "IEEE Spectrum's top tech policy stories of 2026"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Maker corner: printed phonograph cylinders, mechanical seven-segment display, Bluetooth lollipop, MeshCore on LibreSDR, 3D scanning, food-safe prints"
+    },
+    {
+      "date": "2026-12-22",
+      "summary": "Short news: Senate AI chip bills, blacklist, FDA bleach trial, OpenAI agents, new force, Tonga volcano power, manure and permitting, DARPA AMPED, Allient and MICRONIX"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "SpaceX catches Starship booster and ship on Flight 16"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "ISS external cooling loop failure"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Northeast Christmas storm and California King Tides"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "2026 climate records"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "How AI hacked the Internet in 2026, PHP2Shell"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Daraxonrasib pancreatic cancer pill"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "NASA's plutonium crunch for 2028"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Khaemwaset tomb find at Saqqara"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "India's voter roll digitization"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Year-end: math in 2026, AI in science"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Chip design year in review, AI expertise, physics, mask synthesis"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Update: Congress passes AI chip export curbs; short news from The Download"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Short news: IEEE biomedical top five, MIT popular stories"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Short news: QED acquisition, lidar placement study"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Short news: vendor pieces on multi-die, AI interconnect, ship acoustics"
+    },
+    {
+      "date": "2026-12-23",
+      "summary": "Maker corner: singing fruit fly, NES lottery, Pietenpol, Tomy Tutor, shock box, train truck, fictional cell phones, Farey fractions"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Anthropic's 222 cryptography papers and the pushback on AI research restrictions"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "OpenAI's claimed proof of the Beal conjecture, plus mathematicians' year in AI"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Border surveillance towers and migrant deaths: investigation and released dataset"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Europe plans its own human spaceflight program by 2036"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Bottromycin, a shelved antibiotic, finds new life"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Two promising tuberculosis vaccines"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "The problem with crop-based jet fuel"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "ASML's high-NA EUV machine and anamorphic imaging"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Brain discoveries of 2026, astrophysicist Seiji Fujimoto, holiday rituals, Grace Meng"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Short news from The Download: chip bill opposition, rare earths, Anthropic agents, Google search, Roblox, batteries, mistletoe genome, science and AI"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Short news: Semiconductor Engineering pieces"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Short news: Photonics Spectra, EPIC appointment and Infleqtion acquisition"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Maker corner: overengineered router, Doom on a pregnancy test, photoresist coating, Minecraft AI, flying whale, bird feeder, FLOSS Weekly"
+    },
+    {
+      "date": "2026-12-24",
+      "summary": "Robotics top stories of 2026 (not covered in script)"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "SpudCell, the closest yet to artificial life"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "AI and future shock, reverse centaurs and regulation lag"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "IEEE Spectrum's top five telecom stories of 2026"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "Holiday family security checklist"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "Chimps treat friends specially"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "Nine wildest animal discoveries of 2026"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "Maker corner: C-Portify, SCART CRT mod, 3D printer carols, pulse motor kit, fixture-based printing"
+    },
+    {
+      "date": "2026-12-25",
+      "summary": "Short news, Photonics Spectra: Bond Optics investment, LI Labs, Novanta appointment"
+    }
+  ]
+}
